@@ -1,0 +1,82 @@
+# =========================
+# Site Settings
+# =========================
+title: Ilryan
+description: >
+  Portfolio showcasing coursework projects, research scripts,
+  and independent practice as I prepare for a career in industry.
+
+url: "https://ilryan.github.io"
+baseurl: ""   # MUST be empty for user sites
+
+repository: Ilryan/Ilryan.github.io
+
+# =========================
+# Theme
+# =========================
+remote_theme: mmistakes/minimal-mistakes
+
+# =========================
+# Author Info
+# =========================
+author:
+  name: Ilryan
+  bio: Student preparing to enter the workforce with experience in
+        coursework projects, research scripting, and independent practice.
+  location: United States
+
+  # Profile image (placeholder for now)
+  avatar: "/assets/images/profile-placeholder.png"
+
+  links:
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/Ilryan"
+
+# =========================
+# Plugins (GitHub Pages–safe)
+# =========================
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# =========================
+# Markdown / Build
+# =========================
+markdown: kramdown
+highlighter: rouge
+
+# =========================
+# Navigation
+# =========================
+navigation:
+  main:
+    - title: "Home"
+      url: /
+    - title: "Projects"
+      url: /projects/
+    - title: "About"
+      url: /about/
+    - title: "Resume"
+      url: /resume/
+
+# =========================
+# Defaults
+# =========================
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false
